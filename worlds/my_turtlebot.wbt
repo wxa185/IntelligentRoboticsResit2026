@@ -1,0 +1,101 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/robotis/protos/RobotisLds01.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/obstacles/protos/OilBarrel.proto"
+
+WorldInfo {
+  basicTimeStep 64
+}
+Viewpoint {
+  orientation -0.4942720615572447 0.4758854275720613 0.7274807138258083 1.9195786163085589
+  position -0.7096050763087708 -3.629924844412563 11.327201251169596
+  follow "TurtleBot3Burger"
+  followType "Pan and Tilt Shot"
+}
+RectangleArena {
+  floorSize 4 4
+  floorTileSize 6 6
+  wallThickness 0.1
+  wallHeight 0.4
+}
+OilBarrel {
+  translation 1.30587 -1.29985 0.15
+  rotation 0 0 1 0.523599
+  name "oil barrel(1)"
+  height 0.3
+}
+OilBarrel {
+  translation 1.12605 1.12634 0.15
+  height 0.3
+  radius 0.5
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+WoodenBox {
+  translation -0.929564 -1.51394 0.15
+  rotation 0 0 -1 -0.2618053071795865
+  size 1 0.3 0.3
+}
+WoodenBox {
+  translation -1.60418 1.60782 0.15
+  rotation 0 0 1 0.785398
+  name "wooden box(3)"
+  size 1 0.3 0.3
+}
+WoodenBox {
+  translation -0.895795 0.858835 0.15
+  rotation 0 0 1 -0.523595307179586
+  name "wooden box(4)"
+  size 0.3 0.3 0.3
+}
+WoodenBox {
+  translation -1.45986 0.0969358 0.15
+  name "wooden box(7)"
+  size 1.5 0.3 0.3
+}
+WoodenBox {
+  translation -0.280299 1.58791 0.15
+  name "wooden box(8)"
+  size 0.3 0.3 0.3
+}
+WoodenBox {
+  translation 0.372598 -1.60329 0.15
+  rotation 0 0 -1 -0.5236053071795865
+  name "wooden box(5)"
+  size 0.7 0.7 0.3
+}
+WoodenBox {
+  translation 1.62442 -0.246578 0.15
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "wooden box(1)"
+  size 0.7 0.7 0.3
+}
+WoodenBox {
+  translation -1.4757 -1.35489 0.15
+  rotation 0 0 1 -1.5707953071795862
+  name "wooden box(6)"
+  size 1.5 0.3 0.3
+}
+TurtleBot3Burger {
+  rotation 0 0 1 0
+  controller "<extern>"
+  supervisor TRUE
+  extensionSlot [
+    Display {
+      name "map_display"
+      width 256
+      height 256
+    }
+    RobotisLds01 {
+      noise 0
+      enablePhysics FALSE
+    }
+  ]
+}
